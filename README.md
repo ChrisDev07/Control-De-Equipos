@@ -175,8 +175,6 @@ Los tecnicos pueden registrarse desde la pantalla de inicio de sesion. El sistem
 
 ## Notas
 
-- Antes de subir el proyecto a produccion, cambia las credenciales de la base de datos.
-- No publiques contrasenas reales ni datos sensibles en el repositorio.
 - Si usas otro nombre de base de datos, actualiza `includes/config.php`.
 
 ## Autor
